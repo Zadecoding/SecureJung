@@ -452,6 +452,23 @@ export function MarketingHome({
           </div>
         </section>
       </main>
+
+      <footer className="border-t border-white/6 px-6 py-8 sm:px-10">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+            <Logo className="text-xs tracking-[0.18em]" />
+            <p>Passive website security reviews with a strict defensive boundary.</p>
+          </div>
+          <div className="flex flex-wrap gap-4">
+            <Link href="/privacy" className="hover:text-slate-200">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:text-slate-200">
+              Terms of Service
+            </Link>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
